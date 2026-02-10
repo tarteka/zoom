@@ -1,0 +1,388 @@
+/*
+Theme Name: Zoom
+Theme URI: http://tonivilches.com
+Description: Tema creado para la página zoom.cat y Toni Vilches Fotografía
+Version: 1.2
+Author: Sergio Moreno
+Author URI: http://morenosanchez.es
+*/
+
+#clear{
+	clear: both;
+	padding: 0px;
+	margin: 0px;
+}
+
+/*GENERAL*/
+
+body{
+	background: #ffffff url(img/bg.png) repeat;
+	font-family: 'Roboto Slab', serif;
+	font-size: 14px;
+	margin-top: 0px;
+	color: #9b9992;
+	line-height: 2em;
+}
+a {
+	color:#9b9992;
+	text-decoration: none;
+	}
+a:hover {
+	color:#8b8984;
+}
+
+ol{list-style: decimal;}
+ul{list-style: circle;}
+
+h1,h2,h3,h4,h5,h6{
+	font-family: 'Pompiere', cursive;
+	text-transform: uppercase;
+	margin-bottom: 0.5em;
+}
+
+h1{	text-align: center;
+	font-size: xx-large;}
+h2 {font-size: x-large;}
+h3 {font-size: larger}
+
+p{margin-top: 1.5em;
+	
+}
+
+p strong{
+	font-weight: 600;
+	color:#8b8984;
+	
+}
+
+/*HEADER*/
+
+#content-wrapper {
+	width: 1200px;
+	margin-left: auto;
+	margin-right: auto;
+	position: relative;
+
+}
+
+#header{
+	width: 1200px;
+	overflow:visible;
+	display:block;
+	background: url(img/estrellas.png) no-repeat;
+	background-position: 20px 25px;
+	
+}
+
+#logo {width: 60%;
+	display: inline;
+}
+#logo img{
+	margin: 0 0 0 185px;
+	
+}
+#social{
+	float: right;
+	padding-right: 35px;
+	position: absolute;
+	left: 825px;
+	top: 40px;
+	
+}
+#social li {float: left; list-style: none; padding-left: 5px;}
+
+#social li#mail{padding-left: 20px}
+
+
+/*MENU*/
+
+#main-menu{
+	margin-left: 130px;
+	padding-left: 70px;
+	display: block;
+	width: 822px;
+	background: url(img/menu_bg.png) no-repeat;
+	background-position: 70px 0px;
+	height: 69px;
+	position: relative;
+}
+
+#main-menu2{
+	position:absolute ; 
+	bottom: 0px;
+	padding-left: 40px;
+	
+}
+
+#main-menu2 ul {
+	list-style-type: none;
+	list-style-image: none;
+	float: left;
+	}
+	
+#main-menu2 li {
+	display: inline; }
+	
+#main-menu2 ul li a {
+	font-family: 'Pompiere', cursive;
+	color:#746d5b;
+	text-transform: uppercase;
+	font-size: 1.5em;
+	margin-right:  28px;
+	padding: 10px 23px 3px 23px;; 
+	background: #c9c0a3;}
+	
+#main-menu2 ul li a:hover {
+	color:#746d5b;
+	background: #e5dfd1; }
+
+#main-menu2 li.current-menu-item a{ background: #e5dfd1; }
+
+
+/*INDEX.PHP*/
+
+.leer-mas {
+	display: block;
+	width: 25%;
+	margin-top: 15px;
+	margin-bottom:0px;
+   background: #e7dabb;
+   padding: 7.5px 15px;
+   color: #8b8984;
+   text-decoration: none;
+   vertical-align: middle;
+   }
+.leer-mas:hover {
+   background: #fa8b3c;
+   color: #545454;
+   }
+.leer-mas:active {
+   background: #fa8b3c;
+   }
+
+#content {
+	margin-left: 130px;
+	margin-right: 130px;
+	
+}
+
+#slider{
+	border: 15px solid #e7dabb;
+	background-color: #e7dabb;
+	margin:0px 0 10px 0;
+}
+#banners{
+	margin: 0px;
+	padding: 20px 0}
+
+#banner-left{
+	display: inline;
+	width: auto;
+}
+
+#banner-right{
+	display:inline;
+	float: right;
+	width: auto;
+}
+
+.page {
+	border-bottom: 2px solid #5c5749 !important;
+	margin-bottom: 20px;
+}
+#post-content{
+	background-color: #ffffff;
+	border-right: 2px solid #5c5749;
+	border-left: 2px solid #5c5749;
+	border-top: 2px solid #5c5749;
+	border-bottom: 1px dashed #5c5749;
+	padding: 30px;
+}
+
+#post-content img {
+  max-width: 875px !important;
+  height: auto;
+  overflow: auto;
+  zoom: 1;
+}
+#post-content p{
+	text-align: justify;
+}
+
+#post-content ul{padding-left: 60px;}
+#post-content ol{padding-left: 60px;}
+
+.post-title{
+	color:#fa8b3c;
+}
+
+#postmeta{
+	text-align: right;
+	background-color: #ffffff;
+	border-right: 2px solid #5c5749;
+	border-left: 2px solid #5c5749;
+	border-top: 0px solid #5c5749;
+	border-bottom: 2px solid #5c5749;
+	padding: 10px 30px;
+	margin-bottom: 20px;
+
+	
+}
+#postmeta p{
+	margin: 0;
+	line-height: 1;
+}
+
+/*FOOTER*/
+
+#footer{
+	margin-left: 130px;
+	margin-right: 130px;
+	padding-bottom: 50px;
+}
+#f_left{
+	display: inline;
+	width: auto;
+	float: left;
+}
+#f_right{
+	display:inline;
+	float: right;
+	width: auto;
+}
+#footer p{
+	margin: 0;
+	line-height: 1;
+}
+
+/*PAGINACIÓN*/
+
+#paginacion{
+	background-color: #ffffff;
+	border: 1px dashed #5c5749;
+	padding: 10px;
+	margin-bottom: 20px;
+	text-align: center;
+	width: 40%;
+	margin-left: auto;
+	margin-right: auto;
+	
+}
+.alignleft{
+	display: inline;
+	width: auto;
+}
+.alignright{
+	display:inline;
+	width: auto;
+}
+.middle{
+	display:inline;
+	width: auto;
+	padding: 0 20px;
+}
+
+/* COMENTARIOS */
+
+#comments{
+	background-color: #ffffff;
+	border: 2px solid #5c5749;
+	padding: 10px 10px 0 10px;
+	margin-bottom: 20px;
+	width: auto;
+}
+h3#comments {
+	border: 0;
+	color: #5c5749;
+	font-family: 'Roboto Slab', serif;
+	margin-bottom: 0;
+}
+#comments p{
+	padding: 0 30px;
+	margin: 0;
+}
+ol.commentlist {
+ 	list-style-type: none;
+ }
+ol.commentlist li {
+ 	width:auto;
+ 	position:relative;
+ 	overflow:hidden;
+ 	background: #ffffff;
+ 	-webkit-border-radius: 10px;
+ 	border-radius: 10px;
+ 	padding:10px;
+ 	margin: 10px 0;
+ }
+ .comment-author {
+ width: 60%;
+ float:left;
+ height:40px;
+ }
+ .comment-author img {
+ float:left;
+ border: 1px solid #ccc;
+ margin: 2px;
+ }
+ .fn {
+ color: #2d435a;
+ font-weight:bold;
+ font-size:14px;
+ }
+ .says {}
+ 
+ .comment-meta {
+ width: 40%;
+ float:left;
+ height:40px;
+ text-align:right;
+ overflow:hidden;
+ }
+ .comment-awaiting-moderation {
+ position:absolute;
+ left:0px;
+ top:10px;
+ width:100%;
+ margin-right:10px;
+ text-align:right;
+ }
+ .comment-meta a {}
+ ol.commentlist li p {}
+ 
+ .reply a {
+ padding: 5px 10px;
+ background: #c6acd3;
+ -webkit-border-radius: 10px;
+ border-radius: 10px;
+ border: 1px solid #ccc;
+ color:white;
+ text-decoration:none;
+ margin: 5px 0;
+ }
+ 
+.depth-1 {border: 2px solid #fa8b3c;}
+.depth-2 {border: 1px solid #fa8b3c;}
+.depth-3 {border: 1px solid #c6acd3;}
+
+#respond {
+	background-color: #ffffff;
+	border: 1px dashed #5c5749;
+	padding: 10px;
+	margin-bottom: 20px;
+	width: auto;
+}
+
+/*CATEGORIAS*/
+#texto-ancla{
+	border: 15px solid #e7dabb;
+	background-color: #e8dbbc;
+	margin:0px 0px 10px 0px;
+}
+
+#texto-ancla p {
+	margin: 0;
+	text-align: center;
+	font-size: 1.3em;
+	font-style: italic;
+		color: #fa8b3c;
+}
